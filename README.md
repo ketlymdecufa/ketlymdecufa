@@ -1,4 +1,10 @@
-## Olá, Eu sou a Ketly Decufa
+## Olá! Eu sou a Ketly Decufa
+
+🎓 Estudante de Técnico em Informática para Internet pelo Senac.
+💻 Iniciando minha jornada na área de tecnologia e desenvolvimento web
+
+
+
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Ket-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
