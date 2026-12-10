@@ -16,4 +16,4 @@
 
 ##
 
-<img src="https://raw.githubusercontent.com/ gitUser/gitrepo/output/cobrinha.svg" alt=CobrinhaaAnimation"/>
+<img src="https://raw.githubusercontent.com/ketlymdecufa/ketlymdecufa/output/cobrinha.svg" alt=CobrinhaaAnimation"/>
