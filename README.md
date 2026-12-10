@@ -20,4 +20,6 @@
 
 ##
 
-<img src="https://raw.githubusercontent.com/ketlymdecufa/ketlymdecufa/output/cobrinha.svg" alt=CobrinhaaAnimation"/>
+![Cobrinha do GitHub](https://raw.githubusercontent.com/ketlymdecufa/ketlymdecufa/output/github-contribution-grid-snake.svg)
+
+
