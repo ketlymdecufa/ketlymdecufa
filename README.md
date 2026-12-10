@@ -1,6 +1,6 @@
 ## Olá! Eu sou a Ketly Decufa
 
-🎓 Estudante de Técnico em Informática para Internet pelo Senac.
+🎓 Estudante de Técnico em Informática para Internet pelo Senac. <br>
 💻 Iniciando minha jornada na área de tecnologia e desenvolvimento web
 
 
